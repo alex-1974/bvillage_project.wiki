@@ -99,7 +99,7 @@ It can support multiple archetypes, including:
 
 For a major hall-based archetype example, see:
 
-→ [[Niederdeutsches Hallenhaus (Low German Hall House))]]
+→ [[Niederdeutsches Hallenhaus (Low German Hall House)]]
 
 ---
 
