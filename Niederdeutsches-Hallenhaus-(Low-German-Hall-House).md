@@ -1,3 +1,5 @@
+**Construction Domain:** [[Timber Frame (Fachwerk)]]
+
 # Niederdeutsches Hallenhaus (Low German Hall House)
 
 The **Niederdeutsches Hallenhaus**, also known as the *Low German Hall House* or *Fachhallenhaus*, is a traditional timber-framed farmhouse type of the North German Plain. It integrates dwelling, livestock housing, and storage under a single roof and was dominant from the Late Middle Ages until the 19th century [1].
