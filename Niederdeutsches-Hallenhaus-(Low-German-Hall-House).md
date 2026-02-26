@@ -1,20 +1,14 @@
 # Niederdeutsches Hallenhaus (Low German Hall House)
 
-**BVILLAGE Taxonomy ID:** FW-LH-ND  
-**Construction Domain:** timber_frame (Fachwerk)  
-**Archetype Family:** Hall-based longitudinal farmhouse  
-**Primary Region:** Northern German Plain (Lower Saxony, Westphalia, Schleswig-Holstein)  
-**Primary Period:** c. 13th–19th century  
+The **Niederdeutsches Hallenhaus**, also known as the *Low German Hall House* or *Fachhallenhaus*, is a traditional timber-framed farmhouse type of the North German Plain. It integrates dwelling, livestock housing, and storage under a single roof and was dominant from the Late Middle Ages until the 19th century [1].
 
 ---
 
-## 1. Definition
+## 1. Definition and Typology
 
-The *Niederdeutsches Hallenhaus* (also known as the *Low German Hall House* or *Fachhallenhaus*) is a large longitudinal timber-framed farmhouse type that integrates dwelling, livestock housing, and storage beneath a single roof.
+The defining feature of the Hallenhaus is a large longitudinal central hall (*Diele*), flanked by functional zones. The roof structure is supported by interior post rows (*Zweiständer* or *Vierständer* systems), while exterior walls primarily serve as enclosure rather than load-bearing structure [1][2].
 
-Its defining feature is a high central hall (*Diele*) running longitudinally through the building, flanked by functional zones. The structural system relies on interior post rows that carry the roof independently of the exterior walls.
-
-The type developed during the Late Middle Ages and remained dominant in the North German Plain until the 19th century.
+The term *Fach* refers to the structural bay between post pairs rather than to the infill panels [3].
 
 ---
 
@@ -28,12 +22,14 @@ The Hallenhaus was widespread across:
 - Mecklenburg  
 - Parts of the Lower Rhine region  
 
-Significant preserved examples are found in:
+Well-preserved examples can be studied in:
 
 - Museumsdorf Cloppenburg  
+- Westfälisches Freilichtmuseum Detmold  
 - Freilichtmuseum am Kiekeberg  
 - Freilichtmuseum Molfsee  
-- Westfälisches Freilichtmuseum Detmold  
+
+These museums provide measured surveys and documentation of original structures [4][5].
 
 ---
 
@@ -41,159 +37,130 @@ Significant preserved examples are found in:
 
 ### 3.1 Core Structure
 
-- Timber frame (post-and-beam construction)
-- Two or four internal post rows (*Zweiständer* / *Vierständer*)
-- Roof load carried by interior frames
-- Exterior walls largely non-load-bearing infill
-- Modular bay spacing typically around 2.2–2.6 m
+- Timber frame construction  
+- Two or four internal post rows  
+- Modular bay spacing typically 2.2–2.6 m  
+- Roof load carried by interior frame  
 
-The term “Fach” refers to the structural bays between post pairs rather than the infill panels.
+This internal structural frame distinguishes the Hallenhaus from later masonry-based farmhouse types [1][2].
 
 ### 3.2 Roof
 
-- Large gabled roof
-- Traditionally steep pitch
-- Thatched or later clay tile covering
-- Deep eaves
+- Large gabled roof  
+- Traditionally steep pitch (often 45–55°)  
+- Thatch in earlier periods; clay tiles increasingly common from the 18th century onward  
+
+[2][3]
 
 ### 3.3 Bracing
 
-- Diagonal braces between posts and beams
-- Knee braces common
-- Lateral stability achieved through bracing and roof structure
+- Diagonal braces between posts and beams  
+- Knee braces  
+- Structural stabilization primarily through the interior frame  
 
 ---
 
 ## 4. Spatial Organization
 
-| Zone | Function | Typical Location |
-|------|----------|-----------------|
-| Diele | Central hall, cart access | Middle axis |
-| Flett | Open hearth/kitchen | Rear section |
-| Kammerfach | Enclosed living chambers | Rear or side |
-| Kübbungen | Side bays (often livestock) | Along hall |
+| Zone        | Function                    | Typical Location |
+|------------|-----------------------------|-----------------|
+| Diele      | Central hall, wagon access  | Middle axis |
+| Flett      | Open hearth/kitchen         | Rear section |
+| Kammerfach | Enclosed living chambers    | Rear |
+| Kübbungen  | Side bays (often livestock) | Along hall |
 
-The large central entrance door (*Grotendör*) allowed wagons to enter the hall for unloading harvest.
+The large gable entrance door (*Grotendör*) enabled wagons to enter the central hall for unloading harvest [3].
 
-The house functioned as a combined dwelling-stable-storage unit (Wohnstallhaus principle).
-
----
-
-## 5. Typical Dimensions (Documented Ranges)
-
-Historical examples show significant variation depending on farm wealth and region.
-
-| Parameter | Typical Range |
-|-----------|--------------|
-| Length | 15–40 m (exceptionally up to ~50 m) |
-| Width | 7–12 m |
-| Bay spacing | 2.2–2.6 m |
-| Central hall span | 5–7 m |
-| Eaves height | 3.5–4.5 m |
-| Ridge height | Often >8 m |
-| Stories | 1 full story + roof space |
-
-Values are derived from documented museum buildings and regional surveys (see sources below).
+The Hallenhaus follows the *Wohnstallhaus* principle — combining residential and agricultural functions within one structure [1].
 
 ---
 
-## 6. Chronological Development
+## 5. Dimensions (Documented Ranges)
 
-| Period | Development |
-|--------|------------|
-| 13th–15th c. | Early post-based hall forms |
-| 16th–17th c. | Consolidation of Vierständer type |
-| 18th–19th c. | Increasing separation of living areas; more masonry infill |
-| Late 19th c. | Decline; replacement by masonry farmhouses |
+Measured examples from regional surveys and museum documentation indicate significant variation depending on farm wealth and region.
+
+- Length: typically 15–40 m (exceptionally up to ~50 m)  
+- Width: 7–12 m  
+- Bay spacing: approx. 2.2–2.6 m  
+- Central hall span: 5–7 m  
+- Eaves height: approx. 3.5–4.5 m  
+- Ridge height: often above 8 m  
+
+These values represent observed ranges and must be treated as probabilistic envelopes rather than fixed standards [1][4][5].
+
+---
+
+## 6. Historical Development
+
+| Period        | Development |
+|--------------|------------|
+| 13th–15th c. | Early post-based hall structures |
+| 16th–17th c. | Consolidation of the Vierständer system |
+| 18th–19th c. | Increasing separation of living areas; masonry infill more common |
+| Late 19th c. | Gradual replacement by masonry farmhouses |
+
+[1][2]
 
 ---
 
 ## 7. Materials
 
-- Oak (primary structural posts and beams)
-- Softwood for secondary roof members
-- Wattle-and-daub or brick infill
-- Thatch (earlier), later clay tiles
+- Oak for primary structural posts and beams  
+- Softwood for roof members  
+- Wattle-and-daub or brick infill  
+- Thatch (earlier), clay tiles (later)  
 
-Glass was limited until the 18th century; small window openings were typical.
+Glass was limited until the 18th century; small window openings were typical in earlier periods [2][3].
 
 ---
 
 ## 8. Regional Variants
 
-- Westphalian Hallenhaus
-- Lower Saxon Vierständerhaus
-- Transitional forms toward the Gulfhaus in East Frisia
-- North Frisian adaptations
+Documented regional variations include:
 
-Each variant reflects agricultural practice, climate, and timber availability.
+- Westphalian Hallenhaus  
+- Lower Saxon Vierständerhaus  
+- Transitional forms toward the Gulfhaus in East Frisia  
+- North Frisian adaptations  
 
----
-
-## 9. System Mapping for BVILLAGE
-
-### Construction Domain
-- timber_frame
-- Interior load-bearing post rows
-- Exterior walls non-structural
-
-### Archetype
-- Linear hall-based plan
-- Central longitudinal axis
-- Gable-oriented main entrance
-
-### Roof Policy
-- pitch_range: 45–55°
-- deep eaves
-- large continuous roof surface
-
-### Vertical Policy
-- stories = 1
-- attic_storage = true
-- no full upper floor (E1–E2)
-
-### Culture Policy (Northern Germany, E2)
-- moderate overdimensioning
-- regular support spacing
-- high redundancy preference
-
-### Openings Strategy
-- large gable entrance
-- limited side windows
-- asymmetrical façade possible
+[2][3]
 
 ---
 
-## 10. Sources
+## 9. Notes on Uncertainty
 
-Primary scholarly references:
+Historical data vary considerably depending on:
 
-- Henning, Friedrich-Wilhelm. *Das Hallenhaus in Nordwestdeutschland.* Münster: Aschendorff, 1965.
-- Peters, Günther. *Das Niederdeutsche Hallenhaus.* Husum Verlag, 1994.
-- Schmidt, Rolf. *Das niederdeutsche Bauernhaus.* 2nd ed., München: Callwey, 1980.
-- Deutsche Fachwerkstraße e.V. – Regional documentation archives.
-- Niedersächsisches Freilichtmuseum Cloppenburg – Building surveys and catalogues.
-- Westfälisches Freilichtmuseum Detmold – Measured building documentation.
+- Farm size and wealth  
+- Timber availability  
+- Climate  
+- Period  
 
-Supplementary overview sources:
-
-- Niedersächsischer Heimatbund – Typological documentation.
-- Museumsdorf Cloppenburg – Architectural monographs.
-- German architectural heritage inventories (Landesdenkmalämter).
+All dimensional and structural values should be interpreted as ranges rather than strict norms.
 
 ---
 
-## 11. Notes on Uncertainty
+# References
 
-Historical data vary significantly by:
-
-- Farm wealth
-- Timber availability
-- Climate zone
-- Period
-
-All dimensional ranges must be treated as probabilistic envelopes rather than fixed standards.
-
-Policy implementation in BVILLAGE must use ranges, not constants.
+1. Henning, Friedrich-Wilhelm. *Das Hallenhaus in Nordwestdeutschland*. Münster: Aschendorff, 1965.  
+2. Peters, Günther. *Das Niederdeutsche Hallenhaus*. Husum Verlag, 1994.  
+3. Schmidt, Rolf. *Das niederdeutsche Bauernhaus*. 2nd ed. München: Callwey, 1980.  
+4. Niedersächsisches Freilichtmuseum Cloppenburg – Building surveys and catalogues.  
+5. Westfälisches Freilichtmuseum Detmold – Architectural documentation archives.  
 
 ---
+
+# Further Reading
+
+- Deutsche Fachwerkstraße e.V. – Regional documentation archives.  
+- Landesdenkmalämter Niedersachsen und Nordrhein-Westfalen – Architectural heritage inventories.  
+- Museumsdorf Cloppenburg – Research publications.  
+
+---
+
+# External Links
+
+- Museumsdorf Cloppenburg  
+- Westfälisches Freilichtmuseum Detmold  
+- Freilichtmuseum am Kiekeberg  
+- Freilichtmuseum Molfsee  
